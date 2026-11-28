@@ -1,0 +1,6 @@
+{
+  "name": "RadioControl — Gestão de Pacientes e Acesso ao Raio-X",
+  "description": "Sistema completo de gestão de pacientes, dependentes, mensalidades recorrentes, tolerância de 10 dias e controle de acesso ao Raio-X.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
